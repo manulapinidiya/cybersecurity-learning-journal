@@ -1,10 +1,10 @@
 # Cybersecurity Learning Journal
 
-This repository documents my cybersecurity learning journey as I build the foundational and practical skills.
+This repository documents my cybersecurity learning journey as I build both the foundational knowledge and practical skills needed for the field.
 
-It contains notes and write-ups from platforms such as TryHackMe, along with explanations of important cybersecurity concepts in my own words.
+It contains notes and write-ups from platforms such as TryHackMe, along with explanations of key cybersecurity concepts written in my own words.
 
-The main purpose of this repository is to track my progress, improve my understanding and connect what I learn to my practical cybersecurity projects.
+The main purpose of this repository is to track my progress, reinforce my understanding.
 
 ---
 
@@ -24,18 +24,6 @@ Through this learning journal, I aim to improve my knowledge in:
 - Incident response
 - SOC alert investigation
 - Basic cybersecurity scripting
-
----
-
-## Current Learning Path
-
-I am currently following the TryHackMe learning paths in this order:
-
-1. Pre Security
-2. Cyber Security 101
-3. SOC Level 1
-
-My current focus is building a strong understanding of networking, operating systems and defensive security fundamentals.
 
 ---
 
@@ -64,8 +52,6 @@ cybersecurity-learning-journal/
 └── screenshots/
 ```
 
-The structure will be updated as I progress through additional topics.
-
 ---
 
 ## Write-Up Format
@@ -77,7 +63,6 @@ Each write-up may include:
 - Commands and tools used
 - Practical examples
 - Cybersecurity relevance
-- Connection to my projects
 - Problems I encountered
 - What I learned
 - A simple explanation in my own words
@@ -95,51 +80,9 @@ Each write-up may include:
 
 ---
 
-## Practical Projects
-
-I am also applying what I learn to practical cybersecurity projects.
-
-### SOC Home Lab
-
-A virtual SOC environment using tools such as:
-
-- Wazuh
-- Suricata
-- Wireshark
-- Ubuntu
-- Windows
-- VirtualBox
-
-The project includes alert generation, log analysis, network monitoring, incident reports and MITRE ATT&CK mappings.
-
-### Malware PCAP and Incident Response Analysis
-
-A network traffic investigation project involving:
-
-- Wireshark
-- tshark
-- PCAP analysis
-- Victim identification
-- Command-and-control traffic investigation
-- IOC extraction
-- Incident timelines
-- Incident response reports
-
-The concepts documented in this learning journal will help me better understand and improve these projects.
-
----
-
 ## Documentation Policy
 
 This repository is intended as a personal learning journal rather than a collection of TryHackMe solutions.
-
-It does not include:
-
-- Room flags
-- Direct answers to room questions
-- Premium room content
-- Copied explanations from TryHackMe
-- Complete step-by-step solutions
 
 All explanations are written in my own words and focus on the concepts and skills I learned.
 
