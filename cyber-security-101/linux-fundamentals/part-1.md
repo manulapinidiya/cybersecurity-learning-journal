@@ -85,6 +85,13 @@ cat thm
 # Linux Fundamentals
 ```
 
+### Security Relevance
+
+ * Identifying the current user during system investigations.
+ * Locating files of interest using find.
+ * Searching authentication logs for suspicious activity using grep.
+ * Redirecting command output for evidence collection and analysis.
+
 ### Key Takeaways
 
 * Developed confidence in navigating the Linux filesystem using the terminal.
